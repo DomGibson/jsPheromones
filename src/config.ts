@@ -1,0 +1,36 @@
+export const Config = {
+  borderWeight: 1,
+  MapBounds: [200, 112] as const,
+  debug: true,
+  gridSpacing: 10,
+  AntSize: 10,
+  ViewDistance: 1,
+  TrailDropRate: 5,
+  AntsToSpawn: 100,
+  TrailDecayInterval: 20,
+  AlphaPerDecay: 50,
+  gridWeight: 1,
+  ViewAngle: 45,
+  AntStepDistance: 0.35,
+  AntWanderChance: 0.5,
+  AntWanderAmount: 50,
+  MaxSmellTurnRate: 55,
+  MinSmellTurnRate: 20,
+  FoodPerCell: 50,
+  BackgroundColor: "#090c10",
+  StayOnCourseWanderAmount: 25,
+  FrameRate: 30,
+  PercentFoodReturnedToStopTime: 0.99,
+  TrailDecayRange: 250,
+  TrailTransparencyFloor: 0.005,
+  PreloadMap: true,
+  BlockDecaySteps: 10,
+  MinDecayableAlpha: 50,
+  brushTypeDefaultIndex: 1,
+  DirtPerCell: 50,
+
+  // New performance & physics knobs
+  GravityBias: 0.35,          // 0..1 bias pulling ants downward in air/grass
+  UpdateBatches: 2,           // process 1/UpdateBatches of ants per step
+  MaxPheromone: 8,
+};
